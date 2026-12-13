@@ -111,6 +111,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [claude-session-tint](./plugins/claude-session-tint)
 
 ### AI & Speech
+- [muart-mcp](https://github.com/Stark-Will/muart-mcp) - Remote Streamable HTTP MCP server for [Muart API](https://muart.ai/) enabling multimodal image, video, 3D, and speech generation directly inside Claude Code.
 - [speech-ai](https://github.com/fasuizu-br/speech-ai-examples) - Speech AI plugin with pronunciation assessment, text-to-speech, and speech-to-text. 8 MCP tools for language learning, accessibility, and voice applications.
 
 ### Automation DevOps
